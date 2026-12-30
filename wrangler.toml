@@ -31,10 +31,6 @@ binding = "METADATA"
 database_name = "d1-manager-metadata"
 database_id = "029ab67b-2e2f-4395-8972-b5a986aeb905"
 
-# R2 bucket for backups
-[[r2_buckets]]
-binding = "BACKUP_BUCKET"
-bucket_name = "d1-manager-backups"
 
 # Durable Objects bindings
 [[durable_objects.bindings]]
