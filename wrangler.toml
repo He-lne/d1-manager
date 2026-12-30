@@ -41,7 +41,7 @@ script_name = "d1-manager"
 # Durable Object migrations
 [[migrations]]
 tag = "v1"
-new_classes = ["BackupDO"]
+new_sqlite_classes = ["BackupDO"]
 
 # Scheduled Backups - Cron trigger
 [triggers]
